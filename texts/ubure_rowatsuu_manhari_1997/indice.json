@@ -1,0 +1,815 @@
+{
+  "obra": "Uburé Rowatsu'u 'Manharĩ",
+  "textos": [
+    {
+      "n": 1,
+      "id": "ubure_rowatsuu_manhari_1997_t01",
+      "titulo": "DURÉI HÃ WAHÖIMANADZÉ HÃ",
+      "autor": "Adalberto Tserebutuwẽ Wa'morã",
+      "rowatsuuwa": null,
+      "pagina_inicial": 10,
+      "segmentos": 25,
+      "notas": []
+    },
+    {
+      "n": 2,
+      "id": "ubure_rowatsuu_manhari_1997_t02",
+      "titulo": "WEDEHU NHIHÖRI NA ROWATSU'U",
+      "autor": "Alfredo Parapsé",
+      "rowatsuuwa": null,
+      "pagina_inicial": 13,
+      "segmentos": 9,
+      "notas": []
+    },
+    {
+      "n": 3,
+      "id": "ubure_rowatsuu_manhari_1997_t03",
+      "titulo": "PI'ÕI NHITSI NA ROWATSU'U",
+      "autor": "Alfredo Parapsé",
+      "rowatsuuwa": null,
+      "pagina_inicial": 15,
+      "segmentos": 19,
+      "notas": []
+    },
+    {
+      "n": 4,
+      "id": "ubure_rowatsuu_manhari_1997_t04",
+      "titulo": "ABA WATSU'U",
+      "autor": "Rute Rẽwatsu Tsa'amri",
+      "rowatsuuwa": null,
+      "pagina_inicial": 16,
+      "segmentos": 34,
+      "notas": []
+    },
+    {
+      "n": 5,
+      "id": "ubure_rowatsuu_manhari_1997_t05",
+      "titulo": "ROWATSU'U WAHÖIMANADZÉB NA HÃ",
+      "autor": "Marcelo Rupawẽ Tsudzawẽrẽ Xavante",
+      "rowatsuuwa": null,
+      "pagina_inicial": 19,
+      "segmentos": 26,
+      "notas": []
+    },
+    {
+      "n": 6,
+      "id": "ubure_rowatsuu_manhari_1997_t06",
+      "titulo": "AMNHO WATSU'U",
+      "autor": "M. Mazzarello Wa'utomodzapari",
+      "rowatsuuwa": null,
+      "pagina_inicial": 21,
+      "segmentos": 14,
+      "notas": []
+    },
+    {
+      "n": 7,
+      "id": "ubure_rowatsuu_manhari_1997_t07",
+      "titulo": "UTSU WATSU'U",
+      "autor": "Ângelo Wa'ane",
+      "rowatsuuwa": null,
+      "pagina_inicial": 23,
+      "segmentos": 29,
+      "notas": []
+    },
+    {
+      "n": 8,
+      "id": "ubure_rowatsuu_manhari_1997_t08",
+      "titulo": "WAPTÉ HÖIMANADZÉB NA ROWATSU'U",
+      "autor": "Valdemir Höiwa'é'wa",
+      "rowatsuuwa": null,
+      "pagina_inicial": 25,
+      "segmentos": 13,
+      "notas": []
+    },
+    {
+      "n": 9,
+      "id": "ubure_rowatsuu_manhari_1997_t09",
+      "titulo": "DZÖMORĨ WATSU'U",
+      "autor": "Valdemir Höiwa'é'wa",
+      "rowatsuuwa": null,
+      "pagina_inicial": 27,
+      "segmentos": 6,
+      "notas": []
+    },
+    {
+      "n": 10,
+      "id": "ubure_rowatsuu_manhari_1997_t10",
+      "titulo": "ROWATSU'U A'UWẼ HÖIMANADZÉM NA HÃ",
+      "autor": "Carlos Wa'rãiró",
+      "rowatsuuwa": null,
+      "pagina_inicial": 29,
+      "segmentos": 10,
+      "notas": []
+    },
+    {
+      "n": 11,
+      "id": "ubure_rowatsuu_manhari_1997_t11",
+      "titulo": "ATSADA'RÃ AIHÖ'UBUNI UDZÉ WATSU'U",
+      "autor": "Valmir Adzöwẽ",
+      "rowatsuuwa": null,
+      "pagina_inicial": 30,
+      "segmentos": 41,
+      "notas": []
+    },
+    {
+      "n": 12,
+      "id": "ubure_rowatsuu_manhari_1997_t12",
+      "titulo": "ROWATSU'U 'RITÉI'WA HÖIMANADZÉB NA",
+      "autor": "Profiro Teruté Babati",
+      "rowatsuuwa": null,
+      "pagina_inicial": 33,
+      "segmentos": 16,
+      "notas": []
+    },
+    {
+      "n": 13,
+      "id": "ubure_rowatsuu_manhari_1997_t13",
+      "titulo": "ROWATSU'U A'UWẼ HÖIMANADZÉB NA",
+      "autor": "Profiro Teruté Babati",
+      "rowatsuuwa": null,
+      "pagina_inicial": 35,
+      "segmentos": 18,
+      "notas": []
+    },
+    {
+      "n": 14,
+      "id": "ubure_rowatsuu_manhari_1997_t14",
+      "titulo": "ROWATSU'U UMNHI'ÃTSI 'RÃ NA HÃ",
+      "autor": "Boaventura Tserewamarẽwẽ Tserewa'wa",
+      "rowatsuuwa": null,
+      "pagina_inicial": 37,
+      "segmentos": 7,
+      "notas": []
+    },
+    {
+      "n": 15,
+      "id": "ubure_rowatsuu_manhari_1997_t15",
+      "titulo": "TEPE WATSU'U",
+      "autor": "Valdinês Tserehöbö",
+      "rowatsuuwa": null,
+      "pagina_inicial": 39,
+      "segmentos": 18,
+      "notas": []
+    },
+    {
+      "n": 16,
+      "id": "ubure_rowatsuu_manhari_1997_t16",
+      "titulo": "NONI WATSU'U",
+      "autor": "João Batista Tsi'õmowẽ Tsõrõpré",
+      "rowatsuuwa": null,
+      "pagina_inicial": 41,
+      "segmentos": 16,
+      "notas": []
+    },
+    {
+      "n": 17,
+      "id": "ubure_rowatsuu_manhari_1997_t17",
+      "titulo": "AIHÖ'UBUNI NA ROWATSU'U",
+      "autor": "Nicolau Watsipé",
+      "rowatsuuwa": null,
+      "pagina_inicial": 43,
+      "segmentos": 18,
+      "notas": []
+    },
+    {
+      "n": 18,
+      "id": "ubure_rowatsuu_manhari_1997_t18",
+      "titulo": "WAHI'RATA NORĨ HÃ TSIMA 'RE ĨHÖIMANA-DZA'RA-MONO-DZÉ WATSU'U",
+      "autor": "Mateus T. Tseredzé",
+      "rowatsuuwa": null,
+      "pagina_inicial": 45,
+      "segmentos": 9,
+      "notas": []
+    },
+    {
+      "n": 19,
+      "id": "ubure_rowatsuu_manhari_1997_t19",
+      "titulo": "WAROB NA ROWATSU'U",
+      "autor": "Mateus T. Tseredzé",
+      "rowatsuuwa": null,
+      "pagina_inicial": 46,
+      "segmentos": 7,
+      "notas": []
+    },
+    {
+      "n": 20,
+      "id": "ubure_rowatsuu_manhari_1997_t20",
+      "titulo": "A'UWẼ TSIMA 'RE ĨHÖIMANA-DZA'RA-MONO-DZÉB NA HÃ",
+      "autor": "Mateus T. Tseredzé",
+      "rowatsuuwa": null,
+      "pagina_inicial": 47,
+      "segmentos": 11,
+      "notas": []
+    },
+    {
+      "n": 21,
+      "id": "ubure_rowatsuu_manhari_1997_t21",
+      "titulo": "DAHÖIMANADZÉ",
+      "autor": "Alberto Pariwawi Tserebuwa",
+      "rowatsuuwa": null,
+      "pagina_inicial": 49,
+      "segmentos": 12,
+      "notas": []
+    },
+    {
+      "n": 22,
+      "id": "ubure_rowatsuu_manhari_1997_t22",
+      "titulo": "PI'Õ TI'RA ME ĨTSI'UHÖTÖ DZAHURÉ",
+      "autor": "Leandro Aptsi'ré",
+      "rowatsuuwa": null,
+      "pagina_inicial": 50,
+      "segmentos": 31,
+      "notas": []
+    },
+    {
+      "n": 23,
+      "id": "ubure_rowatsuu_manhari_1997_t23",
+      "titulo": "AIBÖ TSIWATSUDU",
+      "autor": "Divina Wa'itõmoro Tsitedzé",
+      "rowatsuuwa": null,
+      "pagina_inicial": 53,
+      "segmentos": 3,
+      "notas": []
+    },
+    {
+      "n": 24,
+      "id": "ubure_rowatsuu_manhari_1997_t24",
+      "titulo": "A'UWẼ UPTABI HÖIMANADZÉ",
+      "autor": "Floriano Matsa Tserenho'é",
+      "rowatsuuwa": "Marino Tsimhöne",
+      "pagina_inicial": 54,
+      "segmentos": 19,
+      "notas": []
+    },
+    {
+      "n": 25,
+      "id": "ubure_rowatsuu_manhari_1997_t25",
+      "titulo": "ADABA WATSU'U",
+      "autor": "Floriano Matsa Tserenho'é",
+      "rowatsuuwa": null,
+      "pagina_inicial": 57,
+      "segmentos": 19,
+      "notas": []
+    },
+    {
+      "n": 26,
+      "id": "ubure_rowatsuu_manhari_1997_t26",
+      "titulo": "A'UWẼ UPTABI HÖIMANADZÉ WATSU'U",
+      "autor": "Eliseu Waduipi Tsipré",
+      "rowatsuuwa": null,
+      "pagina_inicial": 59,
+      "segmentos": 11,
+      "notas": []
+    },
+    {
+      "n": 27,
+      "id": "ubure_rowatsuu_manhari_1997_t27",
+      "titulo": "ROWATSU'U A'UWẼ UPTABI HÖIMANADZÉB NA HÃ",
+      "autor": "Máximo Uratsé Tsi'õmowe",
+      "rowatsuuwa": null,
+      "pagina_inicial": 61,
+      "segmentos": 11,
+      "notas": []
+    },
+    {
+      "n": 28,
+      "id": "ubure_rowatsuu_manhari_1997_t28",
+      "titulo": "UIWEDE NA DATO",
+      "autor": "Xisto Tse'enhi'ru Tserenhimi'rãmi",
+      "rowatsuuwa": null,
+      "pagina_inicial": 63,
+      "segmentos": 19,
+      "notas": []
+    },
+    {
+      "n": 29,
+      "id": "ubure_rowatsuu_manhari_1997_t29",
+      "titulo": "DAPO'RE DZAPU'U'WA WATSU'U",
+      "autor": "Fabiano Ubutuwẽ Madu",
+      "rowatsuuwa": null,
+      "pagina_inicial": 65,
+      "segmentos": 8,
+      "notas": []
+    },
+    {
+      "n": 30,
+      "id": "ubure_rowatsuu_manhari_1997_t30",
+      "titulo": "DANHOHUI'WA HÖIMANADZÉM NA ROWATSU'U",
+      "autor": "Leonardo Urébété Juruna",
+      "rowatsuuwa": null,
+      "pagina_inicial": 67,
+      "segmentos": 10,
+      "notas": []
+    },
+    {
+      "n": 31,
+      "id": "ubure_rowatsuu_manhari_1997_t31",
+      "titulo": "E MARĨ DA HÃ UIWEDE NA DATSI'WAPÉ",
+      "autor": "Leonardo Urébété Juruna",
+      "rowatsuuwa": null,
+      "pagina_inicial": 69,
+      "segmentos": 7,
+      "notas": []
+    },
+    {
+      "n": 32,
+      "id": "ubure_rowatsuu_manhari_1997_t32",
+      "titulo": "PAHÖRI'WA WATSU'U",
+      "autor": "Donato Tsimritu Tsahöbö",
+      "rowatsuuwa": null,
+      "pagina_inicial": 70,
+      "segmentos": 21,
+      "notas": []
+    },
+    {
+      "n": 33,
+      "id": "ubure_rowatsuu_manhari_1997_t33",
+      "titulo": "ROWATSU'U DATSIWADZÉB NA HÃ ÖWAWẼ DURÉ PO'REDZA'ÕNO",
+      "autor": "Vicente Tsimrihu 'Rãirãté",
+      "rowatsuuwa": null,
+      "pagina_inicial": 73,
+      "segmentos": 10,
+      "notas": []
+    },
+    {
+      "n": 34,
+      "id": "ubure_rowatsuu_manhari_1997_t34",
+      "titulo": "WAHÖIMANADZÉ",
+      "autor": "Aquiles Abdzuwẽ W.",
+      "rowatsuuwa": null,
+      "pagina_inicial": 75,
+      "segmentos": 10,
+      "notas": []
+    },
+    {
+      "n": 35,
+      "id": "ubure_rowatsuu_manhari_1997_t35",
+      "titulo": "DURÉI HÃ ĨHI TE TINHIHUDU ÖI BA Ĩ'ANHIMROI-MONO-DZÉ WATSU'U",
+      "autor": "Gideão Diomar Rãiro'odi",
+      "rowatsuuwa": null,
+      "pagina_inicial": 76,
+      "segmentos": 10,
+      "notas": []
+    },
+    {
+      "n": 36,
+      "id": "ubure_rowatsuu_manhari_1997_t36",
+      "titulo": "DURÉI HÃ WAI'A TSIPI'Õ WATSU'U",
+      "autor": "Gideão Diomar Rãiro'odi",
+      "rowatsuuwa": null,
+      "pagina_inicial": 77,
+      "segmentos": 13,
+      "notas": []
+    },
+    {
+      "n": 37,
+      "id": "ubure_rowatsuu_manhari_1997_t37",
+      "titulo": "A'UWẼ UPTABI HÖIMANADZÉM NA ROWATSU'U",
+      "autor": "Modesto Tserewawã'rã",
+      "rowatsuuwa": null,
+      "pagina_inicial": 79,
+      "segmentos": 12,
+      "notas": []
+    },
+    {
+      "n": 38,
+      "id": "ubure_rowatsuu_manhari_1997_t38",
+      "titulo": "ROPOTO NA'RATA NA ROWATSU'U",
+      "autor": "João Bosco",
+      "rowatsuuwa": null,
+      "pagina_inicial": 80,
+      "segmentos": 25,
+      "notas": []
+    },
+    {
+      "n": 39,
+      "id": "ubure_rowatsuu_manhari_1997_t39",
+      "titulo": "ROWATSU'U ROPOTO-MONO-'WA NORĨ NA HÃ",
+      "autor": "Ambrósio Tsere'u'rã",
+      "rowatsuuwa": null,
+      "pagina_inicial": 82,
+      "segmentos": 28,
+      "notas": []
+    },
+    {
+      "n": 40,
+      "id": "ubure_rowatsuu_manhari_1997_t40",
+      "titulo": "ROWATSU'U DURÉI NA HÃ",
+      "autor": "Eliseu Ru'awẽ",
+      "rowatsuuwa": null,
+      "pagina_inicial": 85,
+      "segmentos": 9,
+      "notas": [
+        "Título parcialmente encoberto pela ilustração no impresso; completado pelo sumário."
+      ]
+    },
+    {
+      "n": 41,
+      "id": "ubure_rowatsuu_manhari_1997_t41",
+      "titulo": "UMNHI'ÃTSI 'RÃ'U'RÉ NA WATSU'U",
+      "autor": "Gaspar Warãdzéré Tsiwari",
+      "rowatsuuwa": null,
+      "pagina_inicial": 87,
+      "segmentos": 12,
+      "notas": []
+    },
+    {
+      "n": 42,
+      "id": "ubure_rowatsuu_manhari_1997_t42",
+      "titulo": "HU'U WATSU'U",
+      "autor": "Gilma R. Paratsé",
+      "rowatsuuwa": null,
+      "pagina_inicial": 89,
+      "segmentos": 21,
+      "notas": []
+    },
+    {
+      "n": 43,
+      "id": "ubure_rowatsuu_manhari_1997_t43",
+      "titulo": "PI'Õ TSIWATSUTU WATSU'U",
+      "autor": "Gilma R. Paratsé",
+      "rowatsuuwa": null,
+      "pagina_inicial": 91,
+      "segmentos": 5,
+      "notas": []
+    },
+    {
+      "n": 44,
+      "id": "ubure_rowatsuu_manhari_1997_t44",
+      "titulo": "ĨPRÉDU WATSU'U",
+      "autor": "Rogério Wahöne",
+      "rowatsuuwa": null,
+      "pagina_inicial": 93,
+      "segmentos": 7,
+      "notas": []
+    },
+    {
+      "n": 45,
+      "id": "ubure_rowatsuu_manhari_1997_t45",
+      "titulo": "ĨMORĨ'RADA ROWATSU'U DURÉI NA HÃ",
+      "autor": "Manuel Divino Tséré'õmõrãte",
+      "rowatsuuwa": null,
+      "pagina_inicial": 95,
+      "segmentos": 9,
+      "notas": []
+    },
+    {
+      "n": 46,
+      "id": "ubure_rowatsuu_manhari_1997_t46",
+      "titulo": "A'UWẼ HÖIMANADZÉ",
+      "autor": "Manuel Divino Tséré'õmõrãte",
+      "rowatsuuwa": null,
+      "pagina_inicial": 97,
+      "segmentos": 5,
+      "notas": []
+    },
+    {
+      "n": 47,
+      "id": "ubure_rowatsuu_manhari_1997_t47",
+      "titulo": "'RATA DZÔ AI'REPUDU ĨTSA'ÕMO TE TE ĨTSAPRÕNIDZÉ WATSU'U",
+      "autor": "Tobias Õmohi Aphö'ödi",
+      "rowatsuuwa": null,
+      "pagina_inicial": 98,
+      "segmentos": 53,
+      "notas": []
+    },
+    {
+      "n": 48,
+      "id": "ubure_rowatsuu_manhari_1997_t48",
+      "titulo": "TEPE NA ROWATSU'U",
+      "autor": "José Gonçalves Bu'é",
+      "rowatsuuwa": null,
+      "pagina_inicial": 103,
+      "segmentos": 15,
+      "notas": []
+    },
+    {
+      "n": 49,
+      "id": "ubure_rowatsuu_manhari_1997_t49",
+      "titulo": "DANHO'RÕNI WATSU'U",
+      "autor": "Isaias Prowẽ Tseredzawẽ",
+      "rowatsuuwa": "Adão Ẽtẽpab'rada",
+      "pagina_inicial": 104,
+      "segmentos": 24,
+      "notas": []
+    },
+    {
+      "n": 50,
+      "id": "ubure_rowatsuu_manhari_1997_t50",
+      "titulo": "HU'U NA ROWATSU'U",
+      "autor": "Mateus Tseretopo 'Ré'édi",
+      "rowatsuuwa": null,
+      "pagina_inicial": 107,
+      "segmentos": 21,
+      "notas": []
+    },
+    {
+      "n": 51,
+      "id": "ubure_rowatsuu_manhari_1997_t51",
+      "titulo": "DANHOTÕ NA ROWATSU'U",
+      "autor": "Tito Abdzu",
+      "rowatsuuwa": null,
+      "pagina_inicial": 109,
+      "segmentos": 14,
+      "notas": []
+    },
+    {
+      "n": 52,
+      "id": "ubure_rowatsuu_manhari_1997_t52",
+      "titulo": "UHÖ TEDE'WAI WATSU'U",
+      "autor": "Tito Abdzu",
+      "rowatsuuwa": null,
+      "pagina_inicial": 111,
+      "segmentos": 15,
+      "notas": []
+    },
+    {
+      "n": 53,
+      "id": "ubure_rowatsuu_manhari_1997_t53",
+      "titulo": "BABATI WATSU'U DURÉ HU",
+      "autor": "Elias Robtene Tserewaibê",
+      "rowatsuuwa": null,
+      "pagina_inicial": 113,
+      "segmentos": 9,
+      "notas": []
+    },
+    {
+      "n": 54,
+      "id": "ubure_rowatsuu_manhari_1997_t54",
+      "titulo": "UTÖ NA DATSIPÃRĨ NA ROWATSU'U",
+      "autor": "Adalberto Omnhorõwẽ",
+      "rowatsuuwa": null,
+      "pagina_inicial": 115,
+      "segmentos": 11,
+      "notas": []
+    },
+    {
+      "n": 55,
+      "id": "ubure_rowatsuu_manhari_1997_t55",
+      "titulo": "ROWATSU'U WAROB 'RE NA",
+      "autor": "Leonardo Urébété Juruna",
+      "rowatsuuwa": "Eduardo, Clarêncio, Gerson, Melquiade, Virgílio, Carolino",
+      "pagina_inicial": 116,
+      "segmentos": 6,
+      "notas": []
+    },
+    {
+      "n": 56,
+      "id": "ubure_rowatsuu_manhari_1997_t56",
+      "titulo": "WARO NHITSI HÃ NAMUNCURÁ",
+      "autor": "Leonardo Urébété Juruna",
+      "rowatsuuwa": "Gedeão Tewaté",
+      "pagina_inicial": 117,
+      "segmentos": 20,
+      "notas": []
+    },
+    {
+      "n": 57,
+      "id": "ubure_rowatsuu_manhari_1997_t57",
+      "titulo": "DANHOTÕ WATSU'U",
+      "autor": "Pedro Uiwedewẽ Wa'õmdö",
+      "rowatsuuwa": null,
+      "pagina_inicial": 118,
+      "segmentos": 18,
+      "notas": []
+    },
+    {
+      "n": 58,
+      "id": "ubure_rowatsuu_manhari_1997_t58",
+      "titulo": "A'AMOI WATSU'U",
+      "autor": "Jonatas Tsihipa",
+      "rowatsuuwa": null,
+      "pagina_inicial": 121,
+      "segmentos": 4,
+      "notas": [
+        "Título muito apagado no impresso; leitura confirmada pelo sumário."
+      ]
+    },
+    {
+      "n": 59,
+      "id": "ubure_rowatsuu_manhari_1997_t59",
+      "titulo": "DAHI'RATA WATSU'U",
+      "autor": "Tito Tseretãté",
+      "rowatsuuwa": null,
+      "pagina_inicial": 123,
+      "segmentos": 3,
+      "notas": []
+    },
+    {
+      "n": 60,
+      "id": "ubure_rowatsuu_manhari_1997_t60",
+      "titulo": "ÖNHI'UTU NA ROWATSU'U",
+      "autor": "Tito Tseretãté",
+      "rowatsuuwa": null,
+      "pagina_inicial": 125,
+      "segmentos": 15,
+      "notas": []
+    },
+    {
+      "n": 61,
+      "id": "ubure_rowatsuu_manhari_1997_t61",
+      "titulo": "ROWATSU'U 'RINHARĨDZÉB NA HÃ",
+      "autor": "Amadeu Hörötã'ãwẽ Tsimo Para'udza",
+      "rowatsuuwa": null,
+      "pagina_inicial": 126,
+      "segmentos": 28,
+      "notas": []
+    },
+    {
+      "n": 62,
+      "id": "ubure_rowatsuu_manhari_1997_t62",
+      "titulo": "ROWATSU'U",
+      "autor": "Antônio Tserepta'anẽ",
+      "rowatsuuwa": null,
+      "pagina_inicial": 129,
+      "segmentos": 22,
+      "notas": []
+    },
+    {
+      "n": 63,
+      "id": "ubure_rowatsuu_manhari_1997_t63",
+      "titulo": "DARO WATSU'U MARÃIWATSÉTÉ ÃMA HÃ",
+      "autor": "Boaventura Tserewamarĩwẽ Tsirobo",
+      "rowatsuuwa": null,
+      "pagina_inicial": 131,
+      "segmentos": 27,
+      "notas": []
+    },
+    {
+      "n": 64,
+      "id": "ubure_rowatsuu_manhari_1997_t64",
+      "titulo": "ROWATSU'U ẼTẼNHO'REPRÉ NA HÃ",
+      "autor": "Nicolau Wadza'atiwẽ Tripe",
+      "rowatsuuwa": null,
+      "pagina_inicial": 132,
+      "segmentos": 17,
+      "notas": []
+    },
+    {
+      "n": 65,
+      "id": "ubure_rowatsuu_manhari_1997_t65",
+      "titulo": "WANHIBTI'AI 'RE ROPODO 'RE ĨHÖIMANA-DZA'RA-MONO WATSU'U",
+      "autor": "Mateus Tserewadzé",
+      "rowatsuuwa": null,
+      "pagina_inicial": 133,
+      "segmentos": 9,
+      "notas": []
+    },
+    {
+      "n": 66,
+      "id": "ubure_rowatsuu_manhari_1997_t66",
+      "titulo": "UHÖRE UPA DZÔ ĨWAIRÉBÉDZÉ WATSU'U",
+      "autor": "Mateus Tserewadzé",
+      "rowatsuuwa": null,
+      "pagina_inicial": 134,
+      "segmentos": 29,
+      "notas": []
+    },
+    {
+      "n": 67,
+      "id": "ubure_rowatsuu_manhari_1997_t67",
+      "titulo": "WARADZU NHO'RETIDZÉ - ĨWATSIHUTU 'RADA",
+      "autor": "Vitório Buruwẽwawẽ Wa'ane",
+      "rowatsuuwa": null,
+      "pagina_inicial": 137,
+      "segmentos": 22,
+      "notas": []
+    },
+    {
+      "n": 68,
+      "id": "ubure_rowatsuu_manhari_1997_t68",
+      "titulo": "PI'ÕI WATSU'U, U'U NA HÃ",
+      "autor": "Frederico Ruwadzu Tseretomodzatsé",
+      "rowatsuuwa": "Simão Wa'omrã",
+      "pagina_inicial": 138,
+      "segmentos": 36,
+      "notas": []
+    },
+    {
+      "n": 69,
+      "id": "ubure_rowatsuu_manhari_1997_t69",
+      "titulo": "AIBÖ UTÖ PÃRĨ-PETSE-'WA NA ROWATSU'U",
+      "autor": "Frederico Ruwabdzu Tseretomodzatsé",
+      "rowatsuuwa": "Simão Wa'omorã",
+      "pagina_inicial": 141,
+      "segmentos": 22,
+      "notas": []
+    },
+    {
+      "n": 70,
+      "id": "ubure_rowatsuu_manhari_1997_t70",
+      "titulo": "PARABUBU, DURÉI WATSU'U",
+      "autor": "Josué Duptuwẽ Tewaté",
+      "rowatsuuwa": null,
+      "pagina_inicial": 143,
+      "segmentos": 17,
+      "notas": []
+    },
+    {
+      "n": 71,
+      "id": "ubure_rowatsuu_manhari_1997_t71",
+      "titulo": "ROWATSU'U 'MANHARĨ A'UWẼ HÖIMANADZÉ",
+      "autor": "Espério Warowedewẽ",
+      "rowatsuuwa": null,
+      "pagina_inicial": 144,
+      "segmentos": 29,
+      "notas": []
+    },
+    {
+      "n": 72,
+      "id": "ubure_rowatsuu_manhari_1997_t72",
+      "titulo": "TSI'U",
+      "autor": "Inácio Ai'rero Buprewẽ",
+      "rowatsuuwa": null,
+      "pagina_inicial": 147,
+      "segmentos": 21,
+      "notas": [
+        "Título encoberto pela ilustração no impresso; completado pelo sumário."
+      ]
+    },
+    {
+      "n": 73,
+      "id": "ubure_rowatsuu_manhari_1997_t73",
+      "titulo": "NODZÖ",
+      "autor": "Alexandre Tsitõmowa'a Bupréwẽ",
+      "rowatsuuwa": null,
+      "pagina_inicial": 148,
+      "segmentos": 30,
+      "notas": [
+        "Título encoberto pela ilustração no impresso; completado pelo sumário."
+      ]
+    },
+    {
+      "n": 74,
+      "id": "ubure_rowatsuu_manhari_1997_t74",
+      "titulo": "DZÖMORĨ WATSU'U",
+      "autor": "Paulo Ubuhu",
+      "rowatsuuwa": null,
+      "pagina_inicial": 151,
+      "segmentos": 21,
+      "notas": []
+    },
+    {
+      "n": 75,
+      "id": "ubure_rowatsuu_manhari_1997_t75",
+      "titulo": "ROWATSU'U DURÉI HÃ ABA'WA NA HÃ",
+      "autor": "Abrão Tsibupa Xavante",
+      "rowatsuuwa": null,
+      "pagina_inicial": 152,
+      "segmentos": 28,
+      "notas": []
+    },
+    {
+      "n": 76,
+      "id": "ubure_rowatsuu_manhari_1997_t76",
+      "titulo": "ROWATSU'U DURÉI HÃ A'UWẼ TSIPA NA'RATA NA",
+      "autor": "Abrão Tsibupa Xavante",
+      "rowatsuuwa": null,
+      "pagina_inicial": 155,
+      "segmentos": 16,
+      "notas": []
+    },
+    {
+      "n": 77,
+      "id": "ubure_rowatsuu_manhari_1997_t77",
+      "titulo": "PARAWÃ DZA'RADZÉ - WATSI WATSU'U",
+      "autor": "Heitor Waweirutsi",
+      "rowatsuuwa": null,
+      "pagina_inicial": 157,
+      "segmentos": 56,
+      "notas": []
+    },
+    {
+      "n": 78,
+      "id": "ubure_rowatsuu_manhari_1997_t78",
+      "titulo": "AIBÖ TSI'AHÖI'RÉ NA ROWATSU'U",
+      "autor": "Carolina Rewaptu",
+      "rowatsuuwa": null,
+      "pagina_inicial": 161,
+      "segmentos": 15,
+      "notas": []
+    },
+    {
+      "n": 79,
+      "id": "ubure_rowatsuu_manhari_1997_t79",
+      "titulo": "'RITÉI'WA HÖIMANADZÉ WATSU'U",
+      "autor": "Paulo César",
+      "rowatsuuwa": null,
+      "pagina_inicial": 163,
+      "segmentos": 12,
+      "notas": []
+    },
+    {
+      "n": 80,
+      "id": "ubure_rowatsuu_manhari_1997_t80",
+      "titulo": "DURÉI NA ROWATSU'U PIRINAI'A NORĨ NA ĨWATSU'U: WAPTÉ ROMHÕTSI'WA DZAHURÉ",
+      "autor": "Jonas Tsi'redi Tse",
+      "rowatsuuwa": null,
+      "pagina_inicial": 165,
+      "segmentos": 259,
+      "notas": [
+        "Última linha muito apagada no impresso."
+      ]
+    }
+  ]
+}

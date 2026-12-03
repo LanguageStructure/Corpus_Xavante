@@ -1,5 +1,17 @@
 # Changelog
 
+## [Não lançado]
+
+### Adicionado
+- *Uburé Rowatsu'u 'Manharĩ* (Projeto Tucum – Polo II, coord. Georg Lachnitt, 1997; fonte AX-0051): 80 textos de professores xavante, transcritos visualmente página a página com preservação dos diacríticos do impresso (ĩ, ẽ, ö, õ etc.).
+  - `texts/ubure_rowatsuu_manhari_1997/transcricao.md`: transcrição diplomática, com as quebras de linha e a paginação impressa.
+  - `texts/ubure_rowatsuu_manhari_1997/segmentos.tsv` e `indice.json`: 1.637 segmentos por frase e índice de textos e autores.
+  - `docs/leitura/ubure_rowatsuu_manhari_1997.json`: os mesmos segmentos no leitor público e nas estatísticas.
+- Entrada correspondente em `metadata/rowatsuu-catalog.json`.
+
+### Estado dos dados
+Transcrição não revisada por falante; segmentação automática por frase; sem tradução. Leituras incertas marcadas com `[?]`, trechos ilegíveis no impresso com `[…]`.
+
 ## [0.2.0] — 2026-10-18 (preparação)
 
 ### Adicionado
