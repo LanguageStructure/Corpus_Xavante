@@ -27,6 +27,25 @@
       "status": "extração automática não revisada",
       "translation_status": "a produzir",
       "public_text": false
+    },
+    {
+      "id": "ubure-rowatsuu-manhari-1997",
+      "title": "Uburé Rowatsu'u 'Manharĩ",
+      "alt_title": "Histórias do Povo Xavante",
+      "coordinator": "Georg Lachnitt",
+      "authors": "Cerca de 60 professores xavante cursistas do Projeto Tucum, Polo II (Água Boa, MT); autoria indicada por texto em texts/ubure_rowatsuu_manhari_1997/indice.json",
+      "year": 1997,
+      "publisher": "SEDUC-MT / CAIEMT, Projeto Tucum – Polo II; apoio PRODEAGRO",
+      "place": "Água Boa, MT",
+      "language": "xav",
+      "source_id": "AX-0051",
+      "source_pages": 187,
+      "texts_count": 80,
+      "segments": 1637,
+      "status": "transcrição visual página a página concluída; não revisada por falante",
+      "translation_status": "a produzir",
+      "orthography": "Grafia dos autores (norma de 1976 com variação individual, p. ex. ó para o aberto), preservada sem normalização.",
+      "public_text": true
     }
   ]
 }
