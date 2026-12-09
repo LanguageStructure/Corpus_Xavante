@@ -610,11 +610,11 @@ Duré 'ri hã romhö na te aimatsa, 'ri robnhorédzéb nhiti hã,
 duré róbhö na uptabi õ di.  
 Tô õhõ 're ĩhöimana hã, duré dawededzé te tihöiba.  
 Duré 'ri hã ĩhöimanadzé hã rópi'reba,  
-duré 'ri robnhoré hã róbhöimo niwi te tihöiba,  
+duré 'ri robnhoré hã róbhöimo niwĩ te tihöiba,  
 duré robnhoré'wa hã robhö na tsima höimana dza'ra mono õ di,  
 röwi te tô tsi'rata 're höimana dza'ra.  
 Duré 'ri wawimhã, te tô tsi'uwadzi hã tihöiba, tsiwa'ru marĩ hã,  
-dzatsi tõ da hã, duré tô ĩwihöpö wede hã 'ri babarã niwimhã,  
+dzatsi tõ da hã, duré tô ĩwihöpö wede hã 'ri babarã niwĩmhã,  
 te duré tsi'matsa, duré norõ'rãpitsudu wede hã maparane  
 te tihöimana dzahuré, duré robnhorédzéb hawimhã  
 'ri tẽmem da hã mitsi dzahu (100) ti'ai wa'õno te tihöiba,  
@@ -1506,7 +1506,7 @@ dza tãma adza'ra ni.
 
 ## 49. DANHO'RÕNI WATSU'U
 
-*Isaias Prowẽ Tseredzawẽ* — Rowatu'u'wa: Adão Ẽtẽpab'rada
+*Isaias Prowẽ Tseredzawẽ* — Rowatsu'u'wa: Adão Ẽtẽpab'rada
 
 
 `p. 104`
@@ -1642,14 +1642,14 @@ Uhö dzô da te datsima romhuri dza'ra aba wamhã, dadza'u.
 Dadza'u ma te uhö hã datsima poto aba ni.  
 Da bö oto hömono hã, te te ropidzari dza'ra wamhã,  
 aiwẽtétsi te da te tãma tsa'ra, uhö nhi hã.  
-Ane wa ma te marĩ hã datsadzé hã dama wadzere aba ni,  
+Ãne wa ma te marĩ hã datsadzé hã dama wadzere aba ni,  
 duré rowẽ hã, a'uwẽ norĩ hã te tsima rowẽ dza'ra,  
 mra hã te te tsimroi wẽ-te, duré 'rubu hã.  
 Ãne tsi uburé rowatsu'u õ di.  
 
 ## 53. BABATI WATSU'U DURÉ HU
 
-*Elias Robtene Tserewaibê*
+*Elias Robtene Tserewaibẽ*
 
 
 `p. 113`
@@ -2057,7 +2057,7 @@ tsiwaprotsi õ di. Waptsã ré, te dza tsô mo.
 `p. 135`
 
 E marĩ da waptsãre, te dza tsô mo.  
-Te te wano'õ mono da, upa nhiti ãma paho mono da.  
+Te te wano'õ mono da, upa nhiti ãma pahö mono da.  
 E momo te dza ãma pahö, marã u, pa u.  
 Tawamhã, tsô tsihutu dzahu õ di dza.  
 Tsi'ubdatõ bödö, te dza ãma ne, tsô ĩtsihutu õ na hã.  
@@ -2441,8 +2441,8 @@ Witsi wamhã, te dama rowatsu'u warã ãma.
 Tawamhã ĩhi norĩ hã tsima wẽ dza'ra, tsô tsi'aba'ré da.  
 Tawamhã te duréi tsô ai'aba'ré utö wa'ré dzô hã,  
 ma tsô aihutu uhödö ĩnomrodzéb u hã.  
-Tsô tsihutu wamhã, te oto tsiwi ẽ,  
-ãne te tsiwi ẽré hã, te natsi hö, pi'ã hã natsi hö.  
+Tsô tsihutu wamhã, te oto tsiwi é,  
+ãne te tsiwi éré hã, te natsi hö, pi'ã hã natsi hö.  
 Pikããã ..... pikããã .... pikããã .....  
 ma ãma tsi'ubdatõ tsa'ẽtẽ tihörö na hã pi'ã hã.  
 Tawamhã te mitsi wapté, dame ĩmorĩ hã, tsiwi tsatõ,  

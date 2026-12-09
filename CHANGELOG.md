@@ -9,6 +9,9 @@
   - `docs/leitura/ubure_rowatsuu_manhari_1997.json`: os mesmos segmentos no leitor público e nas estatísticas.
 - Entrada correspondente em `metadata/rowatsuu-catalog.json`.
 
+### Corrigido
+- *Uburé Rowatsu'u 'Manharĩ*: revisão de diacríticos após conferência com o OCR do AX-0051. *Ane* → *Ãne* (texto 52); *tsiwi ẽ/ẽré* → *tsiwi é/éré*, como no impresso e no texto 54 (texto 75); *niwi/niwimhã* → *niwĩ/niwĩmhã* (texto 19); *paho* → *pahö* (texto 66); nome do autor do texto 53 → *Tserewaibẽ*; *Rowatu'u'wa* → *Rowatsu'u'wa* (texto 49). Aplicado à transcrição, aos segmentos, ao índice e aos dados do leitor.
+
 ### Estado dos dados
 Transcrição não revisada por falante; segmentação automática por frase; sem tradução. Leituras incertas marcadas com `[?]`, trechos ilegíveis no impresso com `[…]`.
 
